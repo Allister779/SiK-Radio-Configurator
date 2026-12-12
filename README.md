@@ -60,4 +60,3 @@ GitHub build it and attach it to a release.
 ## Credits and license
 
 Vibed with [Claude](https://claude.ai) by Anthropic. MIT License, see `LICENSE`.
-Not affiliated with 3DR, RFDesign or any radio vendor.
