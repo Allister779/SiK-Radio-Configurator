@@ -2,8 +2,6 @@
 
 A small Windows app to set up and pair SiK telemetry radios (3DR, RFD, HolyBro, HM-TRP and clones).
 
-> **Vibed with Claude.** Written with [Claude](https://claude.ai) by Anthropic.
-
 ## Download and run
 
 Download **SiK-Radio-Tool.exe** from the [latest release](../../releases/latest) and double-click it.
